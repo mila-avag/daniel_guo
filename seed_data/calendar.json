@@ -1,0 +1,658 @@
+{
+  "events": [
+    {
+      "event_id": "7cff02eb528399d96857c8e1",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1764684000.0,
+      "end_datetime": 1764685800.0,
+      "tag": "work",
+      "description": "Sprint roadblocks; Tier 2 escalations; SOC 2 audit prep updates",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "6daca3bf4d1c7d79c0011179",
+      "title": "Dr. Rao",
+      "start_datetime": 1764792000.0,
+      "end_datetime": 1764795600.0,
+      "tag": "personal",
+      "description": "Reminder: arrive 10 min early for paperwork",
+      "location": "4600 Lake Boone Trail, Suite 205",
+      "attendees": []
+    },
+    {
+      "event_id": "fbab909d14f31609a6100fc8",
+      "title": "Dr. Pham",
+      "start_datetime": 1765551600.0,
+      "end_datetime": 1765555200.0,
+      "tag": "personal",
+      "description": "",
+      "location": "Triangle Internal Medicine, 4200 Lake Boone Trail",
+      "attendees": []
+    },
+    {
+      "event_id": "a129694860e7545494d9a7b9",
+      "title": "Game Night",
+      "start_datetime": 1765753200.0,
+      "end_datetime": 1765771200.0,
+      "tag": "personal",
+      "description": "Campaign night — Gloomhaven Frosthaven scenario continuation",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "1205a85d53eca0d2cc50acb4",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1765893600.0,
+      "end_datetime": 1765895400.0,
+      "tag": "work",
+      "description": "Help desk SLA review; Raj training plan; promotion timeline",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "14f6dd90c10c00fb5d1dea8c",
+      "title": "Game Night",
+      "start_datetime": 1766962800.0,
+      "end_datetime": 1766980800.0,
+      "tag": "personal",
+      "description": "Beer + boards — testing new release Wyrmspan",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "ca01a2b3c4d5e6f70819304b",
+      "title": "Soccer — Millbrook",
+      "start_datetime": 1767535200.0,
+      "end_datetime": 1767542400.0,
+      "tag": "personal",
+      "description": "Spring season opener — Field 3 vs Carolina FC Rec",
+      "location": "Millbrook Exchange Park",
+      "attendees": []
+    },
+    {
+      "event_id": "e29d543dee1faef68d099a3e",
+      "title": "Game Night",
+      "start_datetime": 1768172400.0,
+      "end_datetime": 1768190400.0,
+      "tag": "personal",
+      "description": "Co-op night — Spirit Island, Branch & Claw expansion",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "52f430adaab78f2b3863a2b9",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1768312800.0,
+      "end_datetime": 1768314600.0,
+      "tag": "work",
+      "description": "Q1 metrics walkthrough; ticket completion summary; team capacity",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "1b8c9d0e1f2a7b8c9d0e1f2a",
+      "title": "Car at Fred Anderson Mazda",
+      "start_datetime": 1768393800.0,
+      "end_datetime": 1768395600.0,
+      "tag": "personal",
+      "description": "60K service. Raj giving me a ride to work.",
+      "location": "Fred Anderson Mazda, 9025 Capital Blvd",
+      "attendees": []
+    },
+    {
+      "event_id": "abdb0d7417c8c1750ebea215",
+      "title": "Dr. Rao",
+      "start_datetime": 1768420800.0,
+      "end_datetime": 1768424400.0,
+      "tag": "personal",
+      "description": "Office confirmed via app — standard 45-min slot",
+      "location": "4600 Lake Boone Trail, Suite 205",
+      "attendees": []
+    },
+    {
+      "event_id": "f1858cd62d7985c80624c9d6",
+      "title": "SOC 2 Audit Kickoff",
+      "start_datetime": 1769108400.0,
+      "end_datetime": 1769112000.0,
+      "tag": "work",
+      "description": "All IT Ops team. Review audit scope and documentation requirements.",
+      "location": "Conference Room B, Suite 300",
+      "attendees": [
+        "Vernon Osei",
+        "Patricia Hayes",
+        "Raj Patel",
+        "Mike Chen"
+      ]
+    },
+    {
+      "event_id": "c1bfa77c7361b599a720c5e4",
+      "title": "Game Night",
+      "start_datetime": 1769382000.0,
+      "end_datetime": 1769400000.0,
+      "tag": "personal",
+      "description": "Strategy — Brass: Birmingham, 4-player",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "b8f5447be94a8f95640503bc",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1769522400.0,
+      "end_datetime": 1769524200.0,
+      "tag": "work",
+      "description": "Workstation refresh project; vendor selection follow-up",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "ca02b3c4d5e6f7a8192a415c",
+      "title": "Soccer — Millbrook",
+      "start_datetime": 1769954400.0,
+      "end_datetime": 1769961600.0,
+      "tag": "personal",
+      "description": "Week 4 — vs North Hills FC, 9 AM kickoff",
+      "location": "Millbrook Exchange Park",
+      "attendees": []
+    },
+    {
+      "event_id": "1886cb9900343a562c2cfe8e",
+      "title": "Dr. Rao",
+      "start_datetime": 1770235200.0,
+      "end_datetime": 1770238800.0,
+      "tag": "personal",
+      "description": "Bring updated insurance card",
+      "location": "4600 Lake Boone Trail, Suite 205",
+      "attendees": []
+    },
+    {
+      "event_id": "cff5c328d5a33af36040a74d",
+      "title": "1:1 - Vernon / Daniel",
+      "start_datetime": 1770300000.0,
+      "end_datetime": 1770301800.0,
+      "tag": "work",
+      "description": "",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "d0821270674c7825be3cb4e4",
+      "title": "Game Night",
+      "start_datetime": 1770591600.0,
+      "end_datetime": 1770609600.0,
+      "tag": "personal",
+      "description": "Light night — Wingspan + Splendor warm-ups",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "000e68e6fdb6dee90f9468e3",
+      "title": "Access Review - Compliance",
+      "start_datetime": 1771603200.0,
+      "end_datetime": 1771606800.0,
+      "tag": "work",
+      "description": "Individual access review with HR.",
+      "location": "Conference Room A, Suite 300",
+      "attendees": [
+        "Patricia Hayes"
+      ]
+    },
+    {
+      "event_id": "f9f208043f16892c5ee8da3f",
+      "title": "Game Night",
+      "start_datetime": 1771801200.0,
+      "end_datetime": 1771819200.0,
+      "tag": "personal",
+      "description": "Heavy night — Through the Ages, full game",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "4574b57b95752aafd6606e90",
+      "title": "Dr. Rao",
+      "start_datetime": 1772049600.0,
+      "end_datetime": 1772053200.0,
+      "tag": "personal",
+      "description": "Parking garage on west side; validate at front desk",
+      "location": "4600 Lake Boone Trail, Suite 205",
+      "attendees": []
+    },
+    {
+      "event_id": "a1c2e3f4a5b6c7d8e9f0a1b2",
+      "title": "Start seedlings",
+      "start_datetime": 1772373600.0,
+      "end_datetime": 1772377200.0,
+      "tag": "personal",
+      "description": "Tomato seedlings indoors. Cherokee Purple, Brandywine, Black Krim, San Marzano.",
+      "location": "",
+      "attendees": []
+    },
+    {
+      "event_id": "756f5e2d6052a9721f94d32e",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1772546400.0,
+      "end_datetime": 1772548200.0,
+      "tag": "work",
+      "description": "Career conversation; senior role expectations and stretch goals",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "92c4f6a8d1e53b70b2c6eb89",
+      "title": "Dentist - cleaning",
+      "start_datetime": 1772823600.0,
+      "end_datetime": 1772827200.0,
+      "tag": "personal",
+      "description": "",
+      "location": "Raleigh Family Dentistry, 3820 Merton Drive",
+      "attendees": []
+    },
+    {
+      "event_id": "ca03c4d5e6f7a8b9203b526d",
+      "title": "Soccer — Millbrook",
+      "start_datetime": 1772974800.0,
+      "end_datetime": 1772982000.0,
+      "tag": "personal",
+      "description": "Week 7 — vs Brier Creek United, lined up at midfield",
+      "location": "Millbrook Exchange Park",
+      "attendees": []
+    },
+    {
+      "event_id": "70e4560b89336adc5f9eff28",
+      "title": "Game Night",
+      "start_datetime": 1773007200.0,
+      "end_datetime": 1773025200.0,
+      "tag": "personal",
+      "description": "Theme night — horror games (Mansions of Madness)",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "8582f2ac1095a1a342aa17c3",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1773752400.0,
+      "end_datetime": 1773754200.0,
+      "tag": "work",
+      "description": "Incident postmortem follow-ups; on-call rotation tweaks",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "49ae1ea3d198e801cd0fa12e",
+      "title": "Dr. Rao",
+      "start_datetime": 1773860400.0,
+      "end_datetime": 1773864000.0,
+      "tag": "personal",
+      "description": "Co-pay $40 due at check-in",
+      "location": "4600 Lake Boone Trail, Suite 205",
+      "attendees": []
+    },
+    {
+      "event_id": "a1e7efee478c8daa1de2f459",
+      "title": "L. Marsh - personal",
+      "start_datetime": 1773943200.0,
+      "end_datetime": 1773946800.0,
+      "tag": "personal",
+      "description": "",
+      "location": "4208 Six Forks Road, Suite 1400",
+      "attendees": []
+    },
+    {
+      "event_id": "4c01e2b3c4d5f6a7b8c90d1e",
+      "title": "Personal appointment",
+      "start_datetime": 1774029600.0,
+      "end_datetime": 1774035000.0,
+      "tag": "personal",
+      "description": "",
+      "location": "",
+      "attendees": []
+    },
+    {
+      "event_id": "7c41e632a9365b70eed3d86c",
+      "title": "Game Night",
+      "start_datetime": 1774216800.0,
+      "end_datetime": 1774234800.0,
+      "tag": "personal",
+      "description": "Sci-fi night — Twilight Imperium one-shot",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "a5db4507ea42d21a0f3aeaaf",
+      "title": "CPA - Harris & Associates",
+      "start_datetime": 1774710000.0,
+      "end_datetime": 1774713600.0,
+      "tag": "personal",
+      "description": "",
+      "location": "Harris & Associates CPAs, 3100 Glenwood Ave, Suite 210",
+      "attendees": [
+        "Elena Guo"
+      ]
+    },
+    {
+      "event_id": "1a10cc4f05a3911c214f89b3",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1774962000.0,
+      "end_datetime": 1774963800.0,
+      "tag": "work",
+      "description": "Compliance audit deliverables; access review status",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "df7cc5df34ff64749028fdd3",
+      "title": "Dr. Rao",
+      "start_datetime": 1775156400.0,
+      "end_datetime": 1775160000.0,
+      "tag": "personal",
+      "description": "Traffic on Lake Boone — leave the office by 1:30 PM",
+      "location": "4600 Lake Boone Trail, Suite 205",
+      "attendees": []
+    },
+    {
+      "event_id": "ca04d5e6f7a8b9c0314c637e",
+      "title": "Soccer — Millbrook",
+      "start_datetime": 1775394000.0,
+      "end_datetime": 1775401200.0,
+      "tag": "personal",
+      "description": "Mid-season — vs Cary Elite Rec, 9 AM",
+      "location": "Millbrook Exchange Park",
+      "attendees": []
+    },
+    {
+      "event_id": "f93e75b4c43353826fa608bd",
+      "title": "Game Night",
+      "start_datetime": 1775426400.0,
+      "end_datetime": 1775444400.0,
+      "tag": "personal",
+      "description": "Party + euros mix — Werewolf, then Catan",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "4c02f3c4d5e6a7b8c9d01e2f",
+      "title": "Personal day",
+      "start_datetime": 1775822400.0,
+      "end_datetime": 1775854800.0,
+      "tag": "personal",
+      "description": "",
+      "location": "",
+      "attendees": []
+    },
+    {
+      "event_id": "b2d3f4a5b6c7d8e9f0a1b2c3",
+      "title": "Plant tomatoes",
+      "start_datetime": 1775998800.0,
+      "end_datetime": 1776009600.0,
+      "tag": "personal",
+      "description": "Transplant tomato seedlings to garden beds.",
+      "location": "",
+      "attendees": []
+    },
+    {
+      "event_id": "854d09a1283bce822b6f7d51",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1776171600.0,
+      "end_datetime": 1776173400.0,
+      "tag": "work",
+      "description": "Cross-functional support backlog; nursing floor laptop rollout",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "c77cc02b5f18ef0698dbe7f5",
+      "title": "L. Marsh - personal",
+      "start_datetime": 1776189600.0,
+      "end_datetime": 1776193200.0,
+      "tag": "personal",
+      "description": "",
+      "location": "4208 Six Forks Road, Suite 1400",
+      "attendees": []
+    },
+    {
+      "event_id": "f4abecff81fce02d2d007772",
+      "title": "HVAC Tune-Up - Raleigh Heating & Air",
+      "start_datetime": 1776430800.0,
+      "end_datetime": 1776436200.0,
+      "tag": "personal",
+      "description": "Annual AC service. Someone needs to be home.",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Elena Guo"
+      ]
+    },
+    {
+      "event_id": "ca05e6f7a8b9c0d1425d748f",
+      "title": "Soccer — Millbrook",
+      "start_datetime": 1776603600.0,
+      "end_datetime": 1776610800.0,
+      "tag": "personal",
+      "description": "Week 10 — vs Garner Rec, championship qualifier",
+      "location": "Millbrook Exchange Park",
+      "attendees": []
+    },
+    {
+      "event_id": "bce6c0a87032f0f6a4667120",
+      "title": "Game Night",
+      "start_datetime": 1776636000.0,
+      "end_datetime": 1776654000.0,
+      "tag": "personal",
+      "description": "RPG one-shot — Daggerheart playtest with Marcus DM-ing",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "bd4418293041526374aeb42c",
+      "title": "Dinner — Downtown",
+      "start_datetime": 1776898800.0,
+      "end_datetime": 1776907800.0,
+      "tag": "personal",
+      "description": "",
+      "location": "Bida Manda, 222 S Blount St",
+      "attendees": [
+        "Elena Guo"
+      ]
+    },
+    {
+      "event_id": "9046427aff36130c4148e1fe",
+      "title": "Dr. Rao",
+      "start_datetime": 1776970800.0,
+      "end_datetime": 1776974400.0,
+      "tag": "personal",
+      "description": "Address: 4600 Lake Boone Trail, Suite 205 — Suite 205 buzzer",
+      "location": "4600 Lake Boone Trail, Suite 205",
+      "attendees": []
+    },
+    {
+      "event_id": "63c1f42344632f7e4da93567",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1777381200.0,
+      "end_datetime": 1777383000.0,
+      "tag": "work",
+      "description": "Promotion discussion — review packet before HR submission.",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "ca06f7a8b9c0d1e2536e8590",
+      "title": "Soccer — Millbrook",
+      "start_datetime": 1777813200.0,
+      "end_datetime": 1777820400.0,
+      "tag": "personal",
+      "description": "Playoff round — vs Wake Forest Rec, semifinals",
+      "location": "Millbrook Exchange Park",
+      "attendees": []
+    },
+    {
+      "event_id": "2156d80e195f7cf076b553d9",
+      "title": "Game Night",
+      "start_datetime": 1777845600.0,
+      "end_datetime": 1777863600.0,
+      "tag": "personal",
+      "description": "Re-play night — favorites by request",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "8cf0357925efa47aa1ac74d3",
+      "title": "Mentoring - Raj",
+      "start_datetime": 1778160600.0,
+      "end_datetime": 1778164200.0,
+      "tag": "work",
+      "description": "Career development discussion.",
+      "location": "Conference Room C, Suite 300",
+      "attendees": [
+        "Raj Patel"
+      ]
+    },
+    {
+      "event_id": "51d33369118e610299c4ad8c",
+      "title": "Quick sync - Vernon / Daniel",
+      "start_datetime": 1778248800.0,
+      "end_datetime": 1778250600.0,
+      "tag": "work",
+      "description": "Promotion packet review before HR submission. Discuss on-call readiness.",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "157612921244cade666f9452",
+      "title": "Board Game Expo",
+      "start_datetime": 1778508000.0,
+      "end_datetime": 1778529600.0,
+      "tag": "personal",
+      "description": "Triangle Board Game Expo. 10 AM - 6 PM. Tickets in email.",
+      "location": "NC State Fairgrounds, 1025 Blue Ridge Road, Raleigh, NC",
+      "attendees": [
+        "Terrence Washington",
+        "Brandon Torres"
+      ]
+    },
+    {
+      "event_id": "375ff2e1f8ae57a99cdc784e",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1778590800.0,
+      "end_datetime": 1778592600.0,
+      "tag": "work",
+      "description": "Promotion decision follow-up.",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "82318704f2e859830b1977ca",
+      "title": "Dr. Rao",
+      "start_datetime": 1778785200.0,
+      "end_datetime": 1778788800.0,
+      "tag": "personal",
+      "description": "Standard follow-up; reschedule via patient portal if needed",
+      "location": "4600 Lake Boone Trail, Suite 205",
+      "attendees": []
+    },
+    {
+      "event_id": "45903e856b982609b3bdd85f",
+      "title": "Game Night",
+      "start_datetime": 1779660000.0,
+      "end_datetime": 1779678000.0,
+      "tag": "personal",
+      "description": "New campaign launch — Oathsworn: Into the Deepwood",
+      "location": "3417 Barton Creek Drive",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "ed0206450d84e521445e346b",
+      "title": "1:1 — Vernon / Daniel",
+      "start_datetime": 1779800400.0,
+      "end_datetime": 1779802200.0,
+      "tag": "work",
+      "description": "Help desk SLA review; Raj training plan; promotion timeline",
+      "location": "Vernon's office, Suite 300",
+      "attendees": [
+        "Vernon Osei"
+      ]
+    },
+    {
+      "event_id": "cc4fd2dbaef9bb567916be90",
+      "title": "NC State vs UNC — basketball",
+      "start_datetime": 1768694400.0,
+      "end_datetime": 1768705200.0,
+      "tag": "personal",
+      "description": "Lower Level Reserved, Section 109. Meet Terrence at the gate at 6:30.",
+      "location": "PNC Arena, 1400 Edwards Mill Rd, Raleigh",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    },
+    {
+      "event_id": "25ad99354451af6b80ec0661",
+      "title": "Khruangbin — The Ritz",
+      "start_datetime": 1778976000.0,
+      "end_datetime": 1778986800.0,
+      "tag": "personal",
+      "description": "GA show, doors at 7. Dinner at Bida Manda before, then walk over.",
+      "location": "The Ritz, 2820 Industrial Dr, Raleigh",
+      "attendees": [
+        "Elena Guo"
+      ]
+    },
+    {
+      "event_id": "5ad22e66d0db17eaa668b7b6",
+      "title": "NC State vs Duke — basketball",
+      "start_datetime": 1771786800.0,
+      "end_datetime": 1771797600.0,
+      "tag": "personal",
+      "description": "Section 308 (upper level), seats together. Plan to grab beers at Trophy before the game.",
+      "location": "PNC Arena, 1400 Edwards Mill Rd, Raleigh",
+      "attendees": [
+        "Terrence Washington"
+      ]
+    }
+  ]
+}

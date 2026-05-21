@@ -1,0 +1,103 @@
+{
+  "reminders": [
+    {
+      "reminder_id": "96524114374fcc435e9b28d0",
+      "title": "Check garden seedlings",
+      "due_datetime": 1773565200.0,
+      "description": "Check on tomato seedlings - Cherokee Purple, Brandywine, Black Krim, San Marzano",
+      "repetition_unit": null,
+      "repetition_value": null,
+      "time_notified": 1773572400.0
+    },
+    {
+      "reminder_id": "4054f53335b3169c1c8acf7e",
+      "title": "File taxes",
+      "due_datetime": 1776243600.0,
+      "description": "2025 taxes - already filed with CPA, just confirm",
+      "repetition_unit": null,
+      "repetition_value": null,
+      "time_notified": 1775989800.0
+    },
+    {
+      "reminder_id": "3bb68fbb76e5317aab8aaf8c",
+      "title": "HVAC tune-up",
+      "due_datetime": 1776412800.0,
+      "description": "Annual AC service - Raleigh Heating & Air",
+      "repetition_unit": null,
+      "repetition_value": null,
+      "time_notified": 1776413700.0
+    },
+    {
+      "reminder_id": "b2ffb816d99efb70a20b6a60",
+      "title": "Elena's 40th - Bida Manda reservation",
+      "due_datetime": 1776880800.0,
+      "description": "Dinner reservation at Bida Manda for Elena's 40th birthday",
+      "repetition_unit": null,
+      "repetition_value": null,
+      "time_notified": 1776866400.0
+    },
+    {
+      "reminder_id": "f45f37e332c2ef8213657548",
+      "title": "Submit Q1 metrics to Vernon",
+      "due_datetime": 1777107600.0,
+      "description": "Q1 help desk metrics report for promotion review",
+      "repetition_unit": null,
+      "repetition_value": null,
+      "time_notified": null
+    },
+    {
+      "reminder_id": "390932492e0c161856a31b36",
+      "title": "Call L. Marsh re: filing timeline",
+      "due_datetime": 1778238000.0,
+      "description": "Follow up on next steps and deadline for filing.",
+      "repetition_unit": null,
+      "repetition_value": null,
+      "time_notified": null
+    },
+    {
+      "reminder_id": "03836112a50a88d1d20c6cc6",
+      "title": "Board game expo tickets",
+      "due_datetime": 1778486400.0,
+      "description": "Triangle Board Game Expo - tickets in email",
+      "repetition_unit": null,
+      "repetition_value": null,
+      "time_notified": null
+    },
+    {
+      "reminder_id": "e029e3094b5bec24d7e4d0c7",
+      "title": "Pay mortgage",
+      "due_datetime": 1780300800.0,
+      "description": "Wells Fargo mortgage payment - $1,420",
+      "repetition_unit": "month",
+      "repetition_value": 1,
+      "time_notified": null
+    },
+    {
+      "reminder_id": "3ab058887ccf12a8577b9a63",
+      "title": "Pick up sertraline",
+      "due_datetime": 1781078400.0,
+      "description": "Sertraline 100mg refill - CVS on Six Forks",
+      "repetition_unit": "month",
+      "repetition_value": 1,
+      "time_notified": null
+    },
+    {
+      "reminder_id": "cded04cb09cbe1d617f9c405",
+      "title": "Car payment + insurance",
+      "due_datetime": 1781510400.0,
+      "description": "Mazda CX-5 payment and insurance",
+      "repetition_unit": "month",
+      "repetition_value": 1,
+      "time_notified": null
+    },
+    {
+      "reminder_id": "d39ee680a4909ffb4c3df622",
+      "title": "Book dentist follow-up",
+      "due_datetime": 1788685200.0,
+      "description": "6-month follow-up after March cleaning",
+      "repetition_unit": null,
+      "repetition_value": null,
+      "time_notified": null
+    }
+  ]
+}
